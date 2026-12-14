@@ -1,9 +1,5 @@
 # Udacity-AWS AI ML Scholarship Program - AI-Programming-with-Python Nanodegree
-## Project - Pre-trained-Image-Classifier-to-Identify-Dog-Breeds
-
-Pre-trained CNN image classifier (AlexNet, VGG, ResNet) evaluating dog breed identification accuracy and runtime for the AWS AI &amp; ML Scholarship / AI Programming with Python Nanodegree.
-
-# Dog Breed Image Classifier
+# Project - Pre-trained-Image-Classifier-to-Identify-Dog-Breeds
 
 A Python project built for the **AWS AI & ML Scholarship Program — AI Programming with Python Nanodegree**. It uses pre-trained convolutional neural network (CNN) architectures (**AlexNet**, **VGG**, and **ResNet**) to classify images of dogs and non-dogs, identify dog breeds, and benchmark model accuracy and runtime.
 
