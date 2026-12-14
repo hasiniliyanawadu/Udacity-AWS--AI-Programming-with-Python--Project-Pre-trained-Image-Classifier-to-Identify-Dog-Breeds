@@ -42,3 +42,36 @@ dog-breed-image-classifier/
 
 1. Install dependencies
 Ensure Python 3 along with torch, torchvision, and Pillow are installed:
+pip install torch torchvision pillow
+
+2. Run a single model
+python check_images.py --dir pet_images/ --arch resnet --dogfile dognames.txt
+
+3. Run all models in batch
+sh run_models_batch.sh
+
+
+**Model Comparison Notes**
+
+Record your benchmark results after running all three CNN architectures on pet_images/:
+CNN Architecture,% Not-a-Dog Correct,% Dogs Correct,% Breeds Correct,% Match Labels,Elapsed Time (s)
+AlexNet,TBD,TBD,TBD,TBD,TBD
+VGG,TBD,TBD,TBD,TBD,TBD
+ResNet,TBD,TBD,TBD,TBD,TBD
+
+**Acknowledgments**
+AWS AI & ML Scholarship Program & Udacity (AI Programming with Python Nanodegree) for the project starter structure and dataset.
+
+---
+
+### Upload Commands for Your Repo
+
+Inside your project folder, run:
+
+```bash
+git init
+git add .
+git commit -m "Add pre-trained image classifier project for dog breeds"
+git branch -M main
+git remote add origin https://github.com/hasiniliyanawadu/AI-Programming-with-Python---Project-Pre-trained-Image-Classifier-to-Identify-Dog-Breeds.git
+git push -u origin main
