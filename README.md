@@ -15,6 +15,12 @@ The application runs a batch of test images through a selected pre-trained PyTor
 - **Percentage of Correctly Classified Dog Breeds**
 - **Total Elapsed Runtime**
 
+## Setup & Usage
+### 1. Clone the repository
+
+git clone [https://github.com/](https://github.com/)<your-username>/dog-breed-image-classifier.git
+cd dog-breed-image-classifier
+
 ## Project Structure
 
 ```text
