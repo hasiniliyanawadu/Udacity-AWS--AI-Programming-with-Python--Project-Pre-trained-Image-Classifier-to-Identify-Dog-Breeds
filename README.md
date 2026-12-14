@@ -18,53 +18,56 @@ The application runs a batch of test images through a selected pre-trained PyTor
 ## Project Structure
 
 ```text
-dog-breed-image-classifier/
-├── check_images.py          # Main entry point and orchestration script
-├── classifier.py            # Pre-trained CNN inference wrapper (AlexNet, VGG, ResNet)
-├── get_input_args.py        # Command-line argument parser
-├── get_pet_labels.py        # Extracts ground-truth labels from image filenames
-├── classify_images.py       # Compares model predictions against ground-truth labels
-├── adjust_results4_isadog.py# Flags whether labels and predictions represent dogs
-├── calculates_results_stats.py# Computes accuracy percentages and summary statistics
-├── print_results.py         # Prints formatted evaluation results and misclassifications
-├── dognames.txt             # Valid dog breed names
-├── pet_images/              # Sample test images (dogs and non-dogs)
-└── run_models_batch.sh      # Batch script to benchmark AlexNet, VGG, and ResNet
+AI-Programming-with-Python---Project-Pre-trained-Image-Classifier-to-Identify-Dog-Breeds/
+├── check_images.py              # Main entry point and orchestration script
+├── classifier.py                # Pre-trained CNN inference wrapper (AlexNet, VGG, ResNet)
+├── get_input_args.py            # Command-line argument parser
+├── get_pet_labels.py            # Extracts ground-truth labels from image filenames
+├── classify_images.py           # Compares model predictions against ground-truth labels
+├── adjust_results4_isadog.py    # Flags whether labels and predictions represent dogs
+├── calculates_results_stats.py  # Computes accuracy percentages and summary statistics
+├── print_results.py             # Prints formatted evaluation results and misclassifications
+├── dognames.txt                 # Valid dog breed names
+├── pet_images/                  # Sample test images (dogs and non-dogs)
+└── run_models_batch.sh          # Batch script to benchmark AlexNet, VGG, and ResNet
 ```
 
 ## Setup & Usage
 
-**Clone the repository**
+1. **Clone the repository**
    ```bash
    git clone [https://github.com/hasiniliyanawadu/AI-Programming-with-Python---Project-Pre-trained-Image-Classifier-to-Identify-Dog-Breeds.git](https://github.com/hasiniliyanawadu/AI-Programming-with-Python---Project-Pre-trained-Image-Classifier-to-Identify-Dog-Breeds.git)
    cd AI-Programming-with-Python---Project-Pre-trained-Image-Classifier-to-Identify-Dog-Breeds
    ```
 
-1. Install dependencies
-Ensure Python 3 along with torch, torchvision, and Pillow are installed:
-pip install torch torchvision pillow
+2. **Install dependencies**
+   Ensure Python 3 along with `torch`, `torchvision`, and `Pillow` are installed:
+   ```bash
+   pip install torch torchvision pillow
+   ```
 
-2. Run a single model
-python check_images.py --dir pet_images/ --arch resnet --dogfile dognames.txt
+3. **Run a single model**
+   ```bash
+   python check_images.py --dir pet_images/ --arch resnet --dogfile dognames.txt
+   ```
+   Supported `--arch` values: `alexnet`, `vgg`, `resnet`.
 
-3. Run all models in batch
-sh run_models_batch.sh
+4. **Run all models in batch**
+   ```bash
+   sh run_models_batch.sh
+   ```
 
+## Model Comparison Notes
 
-**Model Comparison Notes**
+Record your benchmark results after running all three CNN architectures on `pet_images/`:
 
-Record your benchmark results after running all three CNN architectures on pet_images/:
-CNN Architecture,% Not-a-Dog Correct,% Dogs Correct,% Breeds Correct,% Match Labels,Elapsed Time (s)
-AlexNet,TBD,TBD,TBD,TBD,TBD
-VGG,TBD,TBD,TBD,TBD,TBD
-ResNet,TBD,TBD,TBD,TBD,TBD
+| CNN Architecture | % Not-a-Dog Correct | % Dogs Correct | % Breeds Correct | % Match Labels | Elapsed Time (s) |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **AlexNet** | *TBD* | *TBD* | *TBD* | *TBD* | *TBD* |
+| **VGG** | *TBD* | *TBD* | *TBD* | *TBD* | *TBD* |
+| **ResNet** | *TBD* | *TBD* | *TBD* | *TBD* | *TBD* |
 
-**Acknowledgments**
-AWS AI & ML Scholarship Program & Udacity (AI Programming with Python Nanodegree) for the project starter structure and dataset.
-
----
-
-### Upload Commands for Your Repo
+## Upload to GitHub
 
 Inside your project folder, run:
 
@@ -73,5 +76,10 @@ git init
 git add .
 git commit -m "Add pre-trained image classifier project for dog breeds"
 git branch -M main
-git remote add origin https://github.com/hasiniliyanawadu/AI-Programming-with-Python---Project-Pre-trained-Image-Classifier-to-Identify-Dog-Breeds.git
+git remote add origin [https://github.com/hasiniliyanawadu/AI-Programming-with-Python---Project-Pre-trained-Image-Classifier-to-Identify-Dog-Breeds.git](https://github.com/hasiniliyanawadu/AI-Programming-with-Python---Project-Pre-trained-Image-Classifier-to-Identify-Dog-Breeds.git)
 git push -u origin main
+```
+
+## Acknowledgments
+
+- **AWS AI & ML Scholarship Program** & **Udacity** (*AI Programming with Python Nanodegree*) for the project starter structure and dataset.
