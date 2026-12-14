@@ -15,12 +15,6 @@ The application runs a batch of test images through a selected pre-trained PyTor
 - **Percentage of Correctly Classified Dog Breeds**
 - **Total Elapsed Runtime**
 
-## Setup & Usage
-### 1. Clone the repository
-
-git clone [https://github.com/](https://github.com/)<your-username>/dog-breed-image-classifier.git
-cd dog-breed-image-classifier
-
 ## Project Structure
 
 ```text
@@ -36,3 +30,15 @@ dog-breed-image-classifier/
 ├── dognames.txt             # Valid dog breed names
 ├── pet_images/              # Sample test images (dogs and non-dogs)
 └── run_models_batch.sh      # Batch script to benchmark AlexNet, VGG, and ResNet
+```
+
+## Setup & Usage
+
+**Clone the repository**
+   ```bash
+   git clone [https://github.com/hasiniliyanawadu/AI-Programming-with-Python---Project-Pre-trained-Image-Classifier-to-Identify-Dog-Breeds.git](https://github.com/hasiniliyanawadu/AI-Programming-with-Python---Project-Pre-trained-Image-Classifier-to-Identify-Dog-Breeds.git)
+   cd AI-Programming-with-Python---Project-Pre-trained-Image-Classifier-to-Identify-Dog-Breeds
+   ```
+
+1. Install dependencies
+Ensure Python 3 along with torch, torchvision, and Pillow are installed:
